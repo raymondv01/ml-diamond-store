@@ -1,0 +1,33 @@
+# id|nama|kategori|deskripsi|harga|stok
+ML001|5 Diamonds|Diamond|5 + 0 Bonus|1706|999
+ML002|12 Diamonds|Diamond|11 + 1 Bonus|3974|999
+ML003|19 Diamonds|Diamond|17 + 2 Bonus|6248|999
+ML004|28 Diamonds|Diamond|25 + 3 Bonus|9150|999
+ML005|44 Diamonds|Diamond|40 + 4 Bonus|13637|999
+ML006|59 Diamonds|Diamond|53 + 6 Bonus|18147|999
+ML007|85 Diamonds|Diamond|77 + 8 Bonus|26115|999
+ML008|113 Diamonds|Diamond|102 + 11 Bonus|35239|999
+ML009|170 Diamonds|Diamond|154 + 16 Bonus|52189|999
+ML010|240 Diamonds|Diamond|217 + 23 Bonus|73827|999
+ML011|296 Diamonds|Diamond|256 + 40 Bonus|90825|999
+ML012|408 Diamonds|Diamond|367 + 41 Bonus|124954|999
+ML013|568 Diamonds|Diamond|503 + 65 Bonus|170272|999
+ML014|875 Diamonds|Diamond|774 + 101 Bonus|261024|999
+ML015|1136 Diamonds|Diamond|1006 + 130 Bonus|341762|999
+ML016|1412 Diamonds|Diamond|1258 + 154 Bonus|426666|999
+ML017|2180 Diamonds|Diamond|1862 + 318 Bonus|623966|999
+ML018|3693 Diamonds|Diamond|3202 + 491 Bonus|1074633|500
+ML019|5398 Diamonds|Diamond|4506 + 892 Bonus|1535428|500
+ML020|9302 Diamonds|Diamond|7826 + 1476 Bonus|2643590|200
+ML021|21330 Diamonds|Diamond|17720 + 3610 Bonus|6036271|100
+ML022|Weekly Diamond Pass|Pass|80 Diamond langsung + 20 Diamond/hari selama 7 hari (total 220)|32249|500
+ML023|Weekly Diamond Pass x2|Pass|2 paket Weekly Diamond Pass (total 440 Diamond)|65281|500
+ML024|Weekly Diamond Pass x3|Pass|3 paket Weekly Diamond Pass (total 660 Diamond)|96749|500
+ML025|Weekly Diamond Pass x5|Pass|5 paket Weekly Diamond Pass (total 1100 Diamond)|163204|500
+ML026|Twilight Pass|Pass|Battle pass bulanan Twilight Pass|169168|500
+ML027|Weekly Elite Bundle|Bundle|Bundle mingguan Mobile Legends|16916|500
+ML028|Monthly Epic Bundle|Bundle|Bundle bulanan Mobile Legends|84093|500
+ML029|First Recharge 50|First Recharge|50 + 50 Bonus (khusus akun belum pernah top up)|16720|200
+ML030|First Recharge 150|First Recharge|150 + 150 Bonus (khusus akun belum pernah top up)|49884|200
+ML031|First Recharge 250|First Recharge|250 + 250 Bonus (khusus akun belum pernah top up)|83171|200
+ML032|First Recharge 500|First Recharge|500 + 500 Bonus (khusus akun belum pernah top up)|167229|200
